@@ -1,0 +1,13 @@
+category,region,total_sales,total_orders
+Furniture,Central,160317.56,393
+Furniture,East,206461.36,480
+Furniture,South,116531.47,272
+Furniture,West,245348.36,582
+"Office Supplies",Central,163590.15,865
+"Office Supplies",East,199940.90,1048
+"Office Supplies",South,124424.77,613
+"Office Supplies",West,217466.46,1150
+Technology,Central,168739.19,348
+Technology,East,263116.59,436
+Technology,South,148195.21,252
+Technology,West,247404.95,483
